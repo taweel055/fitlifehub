@@ -1,0 +1,39 @@
+{
+  "name": "fitlifehub",
+  "version": "1.0.0",
+  "description": "A comprehensive fitness and nutrition platform combining FitCoach, fitcoach-react, NutriFit, and FitNutrition",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "server": "nodemon server/server.js",
+    "client": "cd client && npm start",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "heroku-postbuild": "NPM_CONFIG_PRODUCTION=false npm install --prefix client && npm run build --prefix client",
+    "seed": "cd server && node utils/seed.js",
+    "generate-vapid-keys": "cd server && npm run generate-vapid-keys",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "fitness",
+    "nutrition",
+    "workout",
+    "meal planning",
+    "coaching",
+    "AI",
+    "pose detection",
+    "MERN"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
