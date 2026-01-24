@@ -1,0 +1,217 @@
+{
+  "proteins": {
+    "grilled_chicken_breast": {
+      "name": "Grilled Chicken Breast",
+      "per_100g": {
+        "calories": 165,
+        "protein": 31,
+        "carbs": 0,
+        "fat": 3.6
+      },
+      "recipe": "Season chicken breast with salt, pepper, and your favorite spices. Grill on medium-high heat for 6-7 minutes per side until internal temperature reaches 165°F (74°C). Let rest for 5 minutes before slicing."
+    },
+    "salmon_fillet": {
+      "name": "Salmon Fillet",
+      "per_100g": {
+        "calories": 208,
+        "protein": 20,
+        "carbs": 0,
+        "fat": 13
+      },
+      "recipe": "Preheat oven to 400°F (200°C). Season salmon with olive oil, lemon juice, salt, and dill. Bake for 12-15 minutes until flaky. Serve with lemon wedges."
+    },
+    "lean_beef_steak": {
+      "name": "Lean Beef Steak (Sirloin)",
+      "per_100g": {
+        "calories": 183,
+        "protein": 27,
+        "carbs": 0,
+        "fat": 8
+      },
+      "recipe": "Bring steak to room temperature. Season generously with salt and pepper. Sear in a hot cast-iron pan with butter for 3-4 minutes per side for medium-rare. Rest for 5 minutes before serving."
+    },
+    "egg_whites": {
+      "name": "Egg Whites",
+      "per_100g": {
+        "calories": 52,
+        "protein": 11,
+        "carbs": 0.7,
+        "fat": 0.2
+      },
+      "recipe": "Whisk egg whites with a pinch of salt. Cook in a non-stick pan over medium heat, stirring gently until just set. Add herbs or vegetables as desired."
+    },
+    "greek_yogurt": {
+      "name": "Greek Yogurt (0% Fat)",
+      "per_100g": {
+        "calories": 59,
+        "protein": 10,
+        "carbs": 3.6,
+        "fat": 0.7
+      },
+      "recipe": "Serve chilled. Mix with berries, honey, or granola for added flavor. Can be used as a base for smoothies or protein bowls."
+    },
+    "cottage_cheese": {
+      "name": "Cottage Cheese (Low Fat)",
+      "per_100g": {
+        "calories": 98,
+        "protein": 11,
+        "carbs": 3.4,
+        "fat": 4.3
+      },
+      "recipe": "Serve chilled as a snack or side. Great with fruit, honey, or savory toppings like tomatoes and black pepper."
+    }
+  },
+  "carbohydrates": {
+    "brown_rice": {
+      "name": "Brown Rice (Cooked)",
+      "per_100g": {
+        "calories": 112,
+        "protein": 2.6,
+        "carbs": 24,
+        "fat": 0.9
+      },
+      "recipe": "Rinse rice thoroughly. Combine 1 cup rice with 2.5 cups water. Bring to boil, reduce heat, cover and simmer for 45 minutes. Fluff with fork before serving."
+    },
+    "sweet_potato": {
+      "name": "Sweet Potato (Baked)",
+      "per_100g": {
+        "calories": 90,
+        "protein": 2,
+        "carbs": 21,
+        "fat": 0.1
+      },
+      "recipe": "Preheat oven to 400°F (200°C). Pierce sweet potato with fork. Bake for 45-60 minutes until tender. Can be served with cinnamon or as a savory side."
+    },
+    "oatmeal": {
+      "name": "Oatmeal (Cooked)",
+      "per_100g": {
+        "calories": 68,
+        "protein": 2.4,
+        "carbs": 12,
+        "fat": 1.4
+      },
+      "recipe": "Combine 1 part oats with 2 parts water or milk. Bring to boil, reduce heat and simmer for 5 minutes, stirring occasionally. Top with fruits, nuts, or honey."
+    },
+    "quinoa": {
+      "name": "Quinoa (Cooked)",
+      "per_100g": {
+        "calories": 120,
+        "protein": 4.4,
+        "carbs": 21,
+        "fat": 1.9
+      },
+      "recipe": "Rinse quinoa well. Combine 1 cup quinoa with 2 cups water. Bring to boil, reduce heat, cover and simmer for 15 minutes. Fluff with fork."
+    },
+    "whole_wheat_bread": {
+      "name": "Whole Wheat Bread",
+      "per_100g": {
+        "calories": 247,
+        "protein": 13,
+        "carbs": 41,
+        "fat": 3.4
+      },
+      "recipe": "Toast lightly for best texture. Use for sandwiches or serve alongside meals. Store in a cool, dry place."
+    }
+  },
+  "fats": {
+    "avocado": {
+      "name": "Avocado",
+      "per_100g": {
+        "calories": 160,
+        "protein": 2,
+        "carbs": 9,
+        "fat": 15
+      },
+      "recipe": "Cut in half, remove pit. Slice or mash for toast, salads, or as a side. Season with salt, pepper, and lime juice."
+    },
+    "almonds": {
+      "name": "Almonds (Raw)",
+      "per_100g": {
+        "calories": 579,
+        "protein": 21,
+        "carbs": 22,
+        "fat": 50
+      },
+      "recipe": "Enjoy raw as a snack. Can be toasted in a dry pan for enhanced flavor. Use as topping for salads or oatmeal."
+    },
+    "olive_oil": {
+      "name": "Extra Virgin Olive Oil",
+      "per_100g": {
+        "calories": 884,
+        "protein": 0,
+        "carbs": 0,
+        "fat": 100
+      },
+      "recipe": "Use for salad dressings, drizzling over cooked dishes, or light sautéing. Store in a cool, dark place."
+    },
+    "peanut_butter": {
+      "name": "Natural Peanut Butter",
+      "per_100g": {
+        "calories": 588,
+        "protein": 25,
+        "carbs": 20,
+        "fat": 50
+      },
+      "recipe": "Spread on toast or add to smoothies. Stir well before use as natural oils may separate. Store at room temperature."
+    }
+  },
+  "vegetables": {
+    "broccoli": {
+      "name": "Broccoli (Steamed)",
+      "per_100g": {
+        "calories": 35,
+        "protein": 2.4,
+        "carbs": 7,
+        "fat": 0.4
+      },
+      "recipe": "Cut into florets. Steam for 4-5 minutes until bright green and tender-crisp. Season with salt, pepper, and a drizzle of olive oil or lemon juice."
+    },
+    "spinach": {
+      "name": "Spinach (Fresh)",
+      "per_100g": {
+        "calories": 23,
+        "protein": 2.9,
+        "carbs": 3.6,
+        "fat": 0.4
+      },
+      "recipe": "Wash thoroughly. Use fresh in salads or sauté with garlic and olive oil for 2-3 minutes until wilted."
+    },
+    "mixed_salad": {
+      "name": "Mixed Green Salad",
+      "per_100g": {
+        "calories": 20,
+        "protein": 1.5,
+        "carbs": 3.5,
+        "fat": 0.2
+      },
+      "recipe": "Combine fresh greens (lettuce, arugula, spinach). Add cherry tomatoes, cucumber, and your choice of dressing. Toss well before serving."
+    }
+  },
+  "meal_templates": {
+    "breakfast": {
+      "name": "Power Breakfast",
+      "components": ["egg_whites", "oatmeal", "almonds"],
+      "description": "High-protein breakfast to start your day strong"
+    },
+    "lunch": {
+      "name": "Lean Lunch",
+      "components": ["grilled_chicken_breast", "brown_rice", "broccoli", "olive_oil"],
+      "description": "Balanced meal with lean protein and complex carbs"
+    },
+    "dinner": {
+      "name": "Recovery Dinner",
+      "components": ["salmon_fillet", "sweet_potato", "spinach", "avocado"],
+      "description": "Omega-3 rich meal for overnight recovery"
+    },
+    "snack_1": {
+      "name": "Morning Snack",
+      "components": ["greek_yogurt", "almonds"],
+      "description": "Quick protein boost between meals"
+    },
+    "snack_2": {
+      "name": "Afternoon Snack",
+      "components": ["cottage_cheese", "peanut_butter"],
+      "description": "Casein-rich snack for sustained energy"
+    }
+  }
+}
